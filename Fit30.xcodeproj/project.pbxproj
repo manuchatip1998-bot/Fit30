@@ -1,0 +1,792 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F6E0B7CB084B86C7DFAB3C91 /* Fit30Widgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 1CC7B3AAF36EB22438507DC7 /* Fit30Widgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		309A2564CAAA53C2362F5B5A /* Fit30Watch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 75C4D524E785582B5B31E930 /* Fit30Watch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		18CFA6630E38317E43160F4A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 60AE584F9BE2B542FCE96B9B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 17D4636C5CD8811E44F30654;
+			remoteInfo = Fit30Widgets;
+		};
+		FA3B9C34D90825BA6C84D3ED /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 60AE584F9BE2B542FCE96B9B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8DAC5CD73D8C22894D8469CC;
+			remoteInfo = Fit30Watch;
+		};
+		178DA338EBDD421912810C47 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 60AE584F9BE2B542FCE96B9B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 985C18F2282084624D781073;
+			remoteInfo = Fit30;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		81087E71FC73E4B9FCBBE8F6 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				F6E0B7CB084B86C7DFAB3C91 /* Fit30Widgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		524C829152181953F4378023 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				309A2564CAAA53C2362F5B5A /* Fit30Watch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		F6632A55193E491848AC16F8 /* Fit30.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Fit30.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1CC7B3AAF36EB22438507DC7 /* Fit30Widgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = Fit30Widgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		75C4D524E785582B5B31E930 /* Fit30Watch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Fit30Watch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FEF2AC19872C5A1D8C4E29A2 /* Fit30Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Fit30Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		438C04D052A6024785778FDA /* Fit30-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Fit30-Info.plist"; sourceTree = "<group>"; };
+		4E18DBB4C5A0F179A4A128CC /* Fit30.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Fit30.entitlements; sourceTree = "<group>"; };
+		1AD599EC50A5EFA64A5F79FC /* Fit30Widgets-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Fit30Widgets-Info.plist"; sourceTree = "<group>"; };
+		BA104597961D2731499150DC /* Fit30Widgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Fit30Widgets.entitlements; sourceTree = "<group>"; };
+		94A8A02B45659843D73A484D /* Fit30Watch-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Fit30Watch-Info.plist"; sourceTree = "<group>"; };
+		FBE5EF43EF6E7E17E2A7A368 /* Fit30Watch.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Fit30Watch.entitlements; sourceTree = "<group>"; };
+		636D4CA50B5F916C09FE889F /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A5EBEB0A4E96AD01D91C8A2F /* Fit30 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Fit30;
+			sourceTree = "<group>";
+		};
+		5A9434E0D8C8A337EA4CEFE3 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		0ACD1ED142E01874FD30E79C /* Fit30Widgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Fit30Widgets;
+			sourceTree = "<group>";
+		};
+		0FB30C847E2C91391F2E8F65 /* Fit30Watch */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Fit30Watch;
+			sourceTree = "<group>";
+		};
+		0441AE29FC2FE6C0714146C5 /* Fit30Tests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Fit30Tests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		36EB2AEE863A0D023CC0C10F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E1F5FBAAD617C29037147180 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		13F25CF27E17D28F1A8D9953 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A45670DA9755FE637B881DD4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E4A62CFA43C951375B36DDC8 = {
+			isa = PBXGroup;
+			children = (
+				636D4CA50B5F916C09FE889F /* README.md */,
+				1E8B2C244E478B8CC1CD3C75 /* Config */,
+				A5EBEB0A4E96AD01D91C8A2F /* Fit30 */,
+				5A9434E0D8C8A337EA4CEFE3 /* Shared */,
+				0ACD1ED142E01874FD30E79C /* Fit30Widgets */,
+				0FB30C847E2C91391F2E8F65 /* Fit30Watch */,
+				0441AE29FC2FE6C0714146C5 /* Fit30Tests */,
+				EED96CDA55E165BB9A33E969 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1E8B2C244E478B8CC1CD3C75 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				438C04D052A6024785778FDA /* Fit30-Info.plist */,
+				4E18DBB4C5A0F179A4A128CC /* Fit30.entitlements */,
+				1AD599EC50A5EFA64A5F79FC /* Fit30Widgets-Info.plist */,
+				BA104597961D2731499150DC /* Fit30Widgets.entitlements */,
+				94A8A02B45659843D73A484D /* Fit30Watch-Info.plist */,
+				FBE5EF43EF6E7E17E2A7A368 /* Fit30Watch.entitlements */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		EED96CDA55E165BB9A33E969 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F6632A55193E491848AC16F8 /* Fit30.app */,
+				1CC7B3AAF36EB22438507DC7 /* Fit30Widgets.appex */,
+				75C4D524E785582B5B31E930 /* Fit30Watch.app */,
+				FEF2AC19872C5A1D8C4E29A2 /* Fit30Tests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		985C18F2282084624D781073 /* Fit30 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 58F3AB8F866807F339C025CA /* Build configuration list for PBXNativeTarget "Fit30" */;
+			buildPhases = (
+				7C77AD7E61FF3485CB14ADFD /* Sources */,
+				36EB2AEE863A0D023CC0C10F /* Frameworks */,
+				3AAFA11EB781B41B5B9F2A84 /* Resources */,
+				81087E71FC73E4B9FCBBE8F6 /* Embed Foundation Extensions */,
+				524C829152181953F4378023 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4E0BA3F364014FAFA785D820 /* PBXTargetDependency */,
+				D7758B5297B804710B051DF9 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A5EBEB0A4E96AD01D91C8A2F /* Fit30 */,
+				5A9434E0D8C8A337EA4CEFE3 /* Shared */,
+			);
+			name = Fit30;
+			packageProductDependencies = (
+			);
+			productName = Fit30;
+			productReference = F6632A55193E491848AC16F8 /* Fit30.app */;
+			productType = "com.apple.product-type.application";
+		};
+		17D4636C5CD8811E44F30654 /* Fit30Widgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1E1805E4F2C2D55479DE382 /* Build configuration list for PBXNativeTarget "Fit30Widgets" */;
+			buildPhases = (
+				C323C32B41E859A1271AEC7E /* Sources */,
+				E1F5FBAAD617C29037147180 /* Frameworks */,
+				A8AF27F4C752A9DAED078BCD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				0ACD1ED142E01874FD30E79C /* Fit30Widgets */,
+				5A9434E0D8C8A337EA4CEFE3 /* Shared */,
+			);
+			name = Fit30Widgets;
+			packageProductDependencies = (
+			);
+			productName = Fit30Widgets;
+			productReference = 1CC7B3AAF36EB22438507DC7 /* Fit30Widgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		8DAC5CD73D8C22894D8469CC /* Fit30Watch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 620C330E7748C71B04F4678D /* Build configuration list for PBXNativeTarget "Fit30Watch" */;
+			buildPhases = (
+				E59273A748C918EBECAA9B05 /* Sources */,
+				13F25CF27E17D28F1A8D9953 /* Frameworks */,
+				218C756C7DDC5A918C10A868 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				0FB30C847E2C91391F2E8F65 /* Fit30Watch */,
+				5A9434E0D8C8A337EA4CEFE3 /* Shared */,
+			);
+			name = Fit30Watch;
+			packageProductDependencies = (
+			);
+			productName = Fit30Watch;
+			productReference = 75C4D524E785582B5B31E930 /* Fit30Watch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		21798B14DC34877437AE059C /* Fit30Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 990C55712BCF79FBF9629BED /* Build configuration list for PBXNativeTarget "Fit30Tests" */;
+			buildPhases = (
+				2DB5D1200BBCE8EC25F0C866 /* Sources */,
+				A45670DA9755FE637B881DD4 /* Frameworks */,
+				045F02B62DDC337D994E2789 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3E5DB19FC3A7A93426F1FF9E /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				0441AE29FC2FE6C0714146C5 /* Fit30Tests */,
+			);
+			name = Fit30Tests;
+			packageProductDependencies = (
+			);
+			productName = Fit30Tests;
+			productReference = FEF2AC19872C5A1D8C4E29A2 /* Fit30Tests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		60AE584F9BE2B542FCE96B9B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					985C18F2282084624D781073 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					17D4636C5CD8811E44F30654 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					8DAC5CD73D8C22894D8469CC = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					21798B14DC34877437AE059C = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 985C18F2282084624D781073;
+					};
+				};
+			};
+			buildConfigurationList = 99523EFB2DCF5A33F8BE4D7D /* Build configuration list for PBXProject "Fit30" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E4A62CFA43C951375B36DDC8;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EED96CDA55E165BB9A33E969 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				985C18F2282084624D781073 /* Fit30 */,
+				17D4636C5CD8811E44F30654 /* Fit30Widgets */,
+				8DAC5CD73D8C22894D8469CC /* Fit30Watch */,
+				21798B14DC34877437AE059C /* Fit30Tests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3AAFA11EB781B41B5B9F2A84 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A8AF27F4C752A9DAED078BCD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		218C756C7DDC5A918C10A868 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		045F02B62DDC337D994E2789 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7C77AD7E61FF3485CB14ADFD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C323C32B41E859A1271AEC7E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E59273A748C918EBECAA9B05 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2DB5D1200BBCE8EC25F0C866 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4E0BA3F364014FAFA785D820 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 17D4636C5CD8811E44F30654 /* Fit30Widgets */;
+			targetProxy = 18CFA6630E38317E43160F4A /* PBXContainerItemProxy */;
+		};
+		D7758B5297B804710B051DF9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8DAC5CD73D8C22894D8469CC /* Fit30Watch */;
+			targetProxy = FA3B9C34D90825BA6C84D3ED /* PBXContainerItemProxy */;
+		};
+		3E5DB19FC3A7A93426F1FF9E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 985C18F2282084624D781073 /* Fit30 */;
+			targetProxy = 178DA338EBDD421912810C47 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		71B50C57A5B2BB75A04231FF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E44C26D692F54E2B8E57B9F4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		2EB3163E385EFFB0651538CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/Fit30.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/Fit30-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Fit30;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fit30.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		56679091A979103C238763CE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/Fit30.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/Fit30-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Fit30;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fit30.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A531EFAA856C4C5262B9CF74 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = Config/Fit30Widgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/Fit30Widgets-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Fit30;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fit30.app.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B00B30D58CB65E6B9C3FBF26 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = Config/Fit30Widgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/Fit30Widgets-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Fit30;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fit30.app.widgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FB3E5B77448C4A89C727D125 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/Fit30Watch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/Fit30Watch-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Fit30;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = (
+					UIInterfaceOrientationPortrait,
+					UIInterfaceOrientationPortraitUpsideDown,
+				);
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.fit30.app;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fit30.app.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Debug;
+		};
+		F013331F51DE3C1BFF46D686 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/Fit30Watch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/Fit30Watch-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Fit30;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = (
+					UIInterfaceOrientationPortrait,
+					UIInterfaceOrientationPortraitUpsideDown,
+				);
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.fit30.app;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fit30.app.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Release;
+		};
+		FD41A6239772B0FCD9ECE163 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fit30.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Fit30.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Fit30";
+			};
+			name = Debug;
+		};
+		0EE0F391BA248CF373C66886 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.fit30.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Fit30.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Fit30";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		99523EFB2DCF5A33F8BE4D7D /* Build configuration list for PBXProject "Fit30" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71B50C57A5B2BB75A04231FF /* Debug */,
+				E44C26D692F54E2B8E57B9F4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		58F3AB8F866807F339C025CA /* Build configuration list for PBXNativeTarget "Fit30" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2EB3163E385EFFB0651538CD /* Debug */,
+				56679091A979103C238763CE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1E1805E4F2C2D55479DE382 /* Build configuration list for PBXNativeTarget "Fit30Widgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A531EFAA856C4C5262B9CF74 /* Debug */,
+				B00B30D58CB65E6B9C3FBF26 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		620C330E7748C71B04F4678D /* Build configuration list for PBXNativeTarget "Fit30Watch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FB3E5B77448C4A89C727D125 /* Debug */,
+				F013331F51DE3C1BFF46D686 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		990C55712BCF79FBF9629BED /* Build configuration list for PBXNativeTarget "Fit30Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FD41A6239772B0FCD9ECE163 /* Debug */,
+				0EE0F391BA248CF373C66886 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 60AE584F9BE2B542FCE96B9B /* Project object */;
+}

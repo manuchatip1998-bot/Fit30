@@ -1,0 +1,100 @@
+# XcodeGen spec — an alternative to the checked-in Fit30.xcodeproj.
+# Usage: brew install xcodegen && xcodegen generate
+name: Fit30
+options:
+  bundleIdPrefix: com.fit30
+  deploymentTarget:
+    iOS: "18.0"
+    watchOS: "11.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+    ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS: NO
+
+targets:
+  Fit30:
+    type: application
+    platform: iOS
+    sources:
+      - path: Fit30
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.fit30.app
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: Config/Fit30-Info.plist
+        INFOPLIST_KEY_CFBundleDisplayName: Fit30
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.healthcare-fitness
+        CODE_SIGN_ENTITLEMENTS: Config/Fit30.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        TARGETED_DEVICE_FAMILY: "1"
+        ENABLE_PREVIEWS: YES
+    dependencies:
+      - target: Fit30Widgets
+      - target: Fit30Watch
+
+  Fit30Widgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: Fit30Widgets
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.fit30.app.widgets
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: Config/Fit30Widgets-Info.plist
+        INFOPLIST_KEY_CFBundleDisplayName: Fit30
+        CODE_SIGN_ENTITLEMENTS: Config/Fit30Widgets.entitlements
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME: WidgetBackground
+        SKIP_INSTALL: YES
+
+  Fit30Watch:
+    type: application
+    platform: watchOS
+    sources:
+      - path: Fit30Watch
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.fit30.app.watchkitapp
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: Config/Fit30Watch-Info.plist
+        INFOPLIST_KEY_WKCompanionAppBundleIdentifier: com.fit30.app
+        INFOPLIST_KEY_CFBundleDisplayName: Fit30
+        CODE_SIGN_ENTITLEMENTS: Config/Fit30Watch.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        SKIP_INSTALL: YES
+
+  Fit30Tests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: Fit30Tests
+    dependencies:
+      - target: Fit30
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.fit30.app.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: $(BUILT_PRODUCTS_DIR)/Fit30.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Fit30
+        BUNDLE_LOADER: $(TEST_HOST)
+
+schemes:
+  Fit30:
+    build:
+      targets:
+        Fit30: all
+    test:
+      targets:
+        - Fit30Tests
+    run:
+      config: Debug
